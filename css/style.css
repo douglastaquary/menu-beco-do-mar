@@ -1,0 +1,410 @@
+/* Reset e estilos base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-blue: #2B7A9F;
+    --secondary-blue: #4A9CC5;
+    --accent-gold: #F4A460;
+    --text-dark: #2C3E50;
+    --text-light: #7F8C8D;
+    --bg-light: #F8F9FA;
+    --white: #FFFFFF;
+    --seafood-bg: #E8F4F8;
+    --alacarte-bg: #FFF8E7;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: var(--bg-light);
+}
+
+/* Header */
+.header-beco-mar {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+    color: var(--white);
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.header-beco-mar .logo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--white);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.header-beco-mar h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.header-beco-mar .subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin: 0;
+    opacity: 0.95;
+}
+
+/* Navigation */
+.menu-nav {
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 1rem 0;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list li a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.nav-list li a:hover {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(43, 122, 159, 0.3);
+}
+
+/* Menu Sections */
+.menu-section {
+    margin: 4rem 0;
+    padding: 2rem 0;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--primary-blue);
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent-gold), var(--primary-blue));
+    border-radius: 2px;
+}
+
+.subsection {
+    margin: 3rem 0;
+}
+
+.subsection-title {
+    font-size: 1.8rem;
+    color: var(--secondary-blue);
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--accent-gold);
+}
+
+/* Menu Items */
+.menu-item {
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.menu-item.featured {
+    background: linear-gradient(135deg, #FFF8E7 0%, #FFE4B5 100%);
+    border: 2px solid var(--accent-gold);
+}
+
+.menu-item.seafood {
+    background-color: var(--seafood-bg);
+    border-left: 4px solid var(--primary-blue);
+}
+
+.menu-item.alacarte {
+    background-color: var(--alacarte-bg);
+    border-left: 4px solid var(--accent-gold);
+}
+
+.menu-item.drink-item {
+    background: linear-gradient(135deg, #FFF 0%, #F0F8FF 100%);
+}
+
+.item-header h4 {
+    font-size: 1.3rem;
+    color: var(--text-dark);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.item-description {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin: 0.5rem 0;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+.item-prices {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+.price-label {
+    font-weight: 500;
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+.price {
+    font-weight: 700;
+    color: var(--primary-blue);
+    font-size: 1.2rem;
+}
+
+/* Combo Note */
+.combo-note {
+    background-color: #FFF3CD;
+    border-left: 4px solid #FFC107;
+    padding: 1rem 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+}
+
+.combo-note p {
+    margin: 0;
+    color: #856404;
+    font-weight: 500;
+}
+
+/* Adicionais */
+.adicional-item {
+    background-color: var(--white);
+    padding: 1rem;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+.adicional-item:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transform: translateX(5px);
+}
+
+.adicional-item span {
+    font-weight: 500;
+}
+
+.adicional-item .price {
+    color: var(--accent-gold);
+    font-weight: 700;
+}
+
+.adicional-desc {
+    font-size: 0.8rem;
+    color: var(--text-light);
+    margin-left: 0.5rem;
+}
+
+/* Bebidas */
+.bebida-item {
+    background-color: var(--white);
+    padding: 0.8rem 1rem;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+}
+
+.bebida-item:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transform: scale(1.02);
+}
+
+.bebida-nome {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+}
+
+.suco-especial {
+    background: linear-gradient(135deg, #FFF8E7 0%, #FFE4B5 100%);
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+    border: 2px dashed var(--accent-gold);
+}
+
+.suco-especial h4 {
+    color: var(--primary-blue);
+    margin-bottom: 0.5rem;
+}
+
+.suco-especial p {
+    color: var(--text-light);
+    margin: 0.5rem 0;
+}
+
+.beer-type {
+    font-size: 1.3rem;
+    color: var(--secondary-blue);
+    margin: 2rem 0 1rem 0;
+    font-weight: 600;
+}
+
+/* Footer */
+.footer-beco-mar {
+    background: linear-gradient(135deg, var(--text-dark) 0%, #34495E 100%);
+    color: var(--white);
+    padding: 3rem 0 2rem 0;
+    margin-top: 5rem;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-logo {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--white);
+    margin-bottom: 1rem;
+}
+
+.footer-beco-mar h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin: 0.5rem 0;
+}
+
+.footer-beco-mar p {
+    opacity: 0.9;
+    margin: 0.3rem 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-beco-mar .logo {
+        width: 120px;
+        height: 120px;
+    }
+
+    .header-beco-mar h1 {
+        font-size: 2.2rem;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-list li a {
+        display: block;
+        width: 200px;
+        text-align: center;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .subsection-title {
+        font-size: 1.5rem;
+    }
+
+    .menu-item {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-beco-mar h1 {
+        font-size: 1.8rem;
+    }
+
+    .header-beco-mar .subtitle {
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 1.7rem;
+    }
+
+    .item-prices {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.3rem;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Print styles */
+@media print {
+    .menu-nav {
+        display: none;
+    }
+
+    .menu-item {
+        break-inside: avoid;
+    }
+}
