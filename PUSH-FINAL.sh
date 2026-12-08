@@ -1,0 +1,41 @@
+#!/bin/bash
+
+echo "========================================"
+echo "🚀 PUSH FINAL - Menu Beco do Mar"
+echo "========================================"
+echo ""
+
+cd /workspace/beco-do-mar-temp
+
+echo "📊 Status do repositório:"
+echo "Branch: $(git branch --show-current)"
+echo "Commits: $(git log --oneline | wc -l) commits"
+echo "Remote: $(git remote get-url origin 2>/dev/null || echo 'não configurado')"
+echo ""
+
+echo "========================================"
+echo "✅ EXECUTE ESTES COMANDOS:"
+echo "========================================"
+echo ""
+echo "cd /workspace/beco-do-mar-temp"
+echo ""
+echo "# Configurar remote (se necessário)"
+echo "git remote set-url origin https://github.com/douglastaquary/menu-beco-do-mar.git"
+echo ""
+echo "# Fazer push"
+echo "git push -u origin main"
+echo ""
+echo "========================================"
+echo ""
+echo "Se pedir credenciais:"
+echo "  Username: douglastaquary"
+echo "  Password: [SEU TOKEN PESSOAL]"
+echo ""
+echo "========================================"
+echo ""
+echo "📊 Commits que serão enviados:"
+git log --oneline | head -10
+echo ""
+echo "Total: $(git log --oneline | wc -l) commits"
+echo ""
+echo "========================================"
