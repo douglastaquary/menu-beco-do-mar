@@ -1,6 +1,6 @@
 :root {
-  --layout-v2-primary: #563020;
-  --layout-v2-accent: #c5831a;
+  --layout-v2-primary: #0E3D52;
+  --layout-v2-accent: #2B7A9F;
   --layout-v2-bg: #fafafa;
   --layout-v2-surface: #ffffff;
   --layout-v2-text: #30323b;
@@ -139,7 +139,7 @@ body:not(.layout-v2) .layout-v2-header-spacer {
 }
 
 .layout-v2-search-panel input:focus {
-  outline: 2px solid rgba(197, 131, 26, 0.35);
+  outline: 2px solid rgba(43, 122, 159, 0.35);
   border-color: var(--layout-v2-accent);
 }
 
@@ -247,7 +247,7 @@ body.layout-v2-search-active .cardapioCategoria {
 }
 
 @keyframes layout-v2-search-pulse {
-  0% { background: rgba(197, 131, 26, 0.28); }
+  0% { background: rgba(43, 122, 159, 0.28); }
   100% { background: transparent; }
 }
 
@@ -525,14 +525,14 @@ body.layout-v2 .produtoContainer.layout-v2-product-row:active {
 }
 
 .layout-v2-primary-tab.is-active {
-  box-shadow: 0 10px 22px rgba(86, 48, 32, 0.22);
+  box-shadow: 0 10px 22px rgba(14, 61, 82, 0.22);
 }
 
 .layout-v2-primary-tab.is-active::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(86, 48, 32, 0.08), rgba(86, 48, 32, 0.82));
+  background: linear-gradient(180deg, rgba(14, 61, 82, 0.08), rgba(14, 61, 82, 0.82));
 }
 
 .layout-v2-primary-tab.is-active img {
@@ -765,7 +765,7 @@ body.layout-v2 .layout-v2-destaque-badge {
   margin: 0 0 6px;
   padding: 4px 8px;
   border-radius: 999px;
-  color: #4f1b14;
+  color: #0E3D52;
   background: #f3c66c;
   font-size: 0.62rem;
   font-weight: 900;

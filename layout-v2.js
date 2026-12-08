@@ -5,12 +5,10 @@
     const params = new URLSearchParams(window.location.search);
     const GROUP_BY_CATEGORY = {
         cervejas: 'cervejas',
-        'drinks-especiais-da-casa': 'caipirinhas',
-        'caipirinhas-do-beco': 'caipirinhas',
-        coqueteis: 'caipirinhas',
-        'agua-e-refrigerantes': 'sem-alcool',
+        drinks: 'drinks',
         sucos: 'sem-alcool',
-        'cachacas-do-beco': 'cachacas'
+        'refrigerantes-e-aguas': 'sem-alcool',
+        doses: 'doses'
     };
 
     let activePrimaryGroup = 'cardapio';
@@ -416,18 +414,16 @@
         }
 
         const TAB_DEFS = [
-            { id: '600ml', label: '600 ml' },
+            { id: '600ml', label: 'Garrafa 600 ml' },
             { id: 'longneck', label: 'Long neck' },
-            { id: 'lata-269', label: 'Lata 269' },
-            { id: 'lata-350', label: 'Lata 350' }
+            { id: 'outros', label: 'Ices e energético' }
         ];
 
         function tabIdForProduct(product) {
             const desc = product.querySelector('.threeDots')?.textContent || '';
             if (/long neck/i.test(desc)) return 'longneck';
-            if (/350 ml/i.test(desc)) return 'lata-350';
-            if (/269 ml/i.test(desc)) return 'lata-269';
-            return '600ml';
+            if (/600 ml/i.test(desc)) return '600ml';
+            return 'outros';
         }
 
         const panels = {};
@@ -538,8 +534,8 @@
 
         shareButton?.addEventListener('click', async function () {
             const shareData = {
-                title: 'Cardápio Beco da Praia',
-                text: 'Confira o cardápio do Beco da Praia',
+                title: 'Cardápio Beco do Mar',
+                text: 'Confira o cardápio do Beco do Mar',
                 url: window.location.href.split('?')[0] + '?layout=v2'
             };
             if (navigator.share) {
@@ -611,7 +607,7 @@
                 const description = product.querySelector('.threeDots')?.textContent.trim() || '';
                 const price = Array.from(product.querySelectorAll('.divCardProduto p'))
                     .map(function (node) { return node.textContent.trim(); })
-                    .find(function (text) { return /^R\$|Dose|Litro|MEIA|INTEIRA|UNID/i.test(text); }) || '';
+                    .find(function (text) { return /^R\$|Dose|Litro|MEIA|INTEIRA|UNID|MÉDIA|GRANDE|PESSOAS/i.test(text); }) || '';
 
                 if (
                     title.toLowerCase().includes(normalized)
@@ -799,7 +795,7 @@
         initProductEnhancements();
         cervejaTabsController = initCervejaTabs();
         applyPrimaryGroup('cardapio', { scrollTo: false });
-        cervejaTabsController?.syncCategory('mais-pedidos');
+        cervejaTabsController?.syncCategory('pratos-executivos');
         updateNavHeights();
 
         const navInner = document.querySelector('.cardapio-nav-inner');
