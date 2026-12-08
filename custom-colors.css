@@ -1,0 +1,99 @@
+/* Customização de Cores - Beco do Mar */
+/* Tema Marítimo (Azul) em vez de Nordestino (Terracota) */
+
+/* Cores principais - Azul marítimo */
+:root {
+    --cor-principal: #2B7A9F;
+    --cor-secundaria: #1A5F7A;
+    --cor-destaque: #57A6C8;
+    --cor-clara: #A8D8EA;
+}
+
+/* Header */
+.header-beco-nome {
+    color: #2B7A9F !important;
+}
+
+.header-beco-subtitulo {
+    color: #1A5F7A !important;
+}
+
+/* Menu Lateral */
+.menu-lateral {
+    background: linear-gradient(180deg, #2B7A9F 0%, #1A5F7A 100%) !important;
+}
+
+.menu-lateral-links button:hover,
+.menu-lateral-links button:focus,
+.menu-lateral-links a:hover {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Navegação do Cardápio */
+.navegacao-cardapio button.ativo {
+    background-color: #2B7A9F !important;
+    border-color: #2B7A9F !important;
+}
+
+.navegacao-cardapio button:hover {
+    background-color: #57A6C8 !important;
+    border-color: #57A6C8 !important;
+}
+
+/* Preços */
+.cardapio-item-preco {
+    color: #2B7A9F !important;
+}
+
+/* Botões */
+.btn-primary,
+button[data-action="add-to-cart"] {
+    background-color: #2B7A9F !important;
+    border-color: #2B7A9F !important;
+}
+
+.btn-primary:hover {
+    background-color: #1A5F7A !important;
+    border-color: #1A5F7A !important;
+}
+
+/* Links */
+a {
+    color: #2B7A9F;
+}
+
+a:hover {
+    color: #1A5F7A;
+}
+
+/* Destaques */
+.destaque,
+.promocao {
+    border-left: 4px solid #2B7A9F !important;
+}
+
+/* Layout V2 - Hero */
+.layout-v2-hero-caption button {
+    background-color: #2B7A9F !important;
+}
+
+.layout-v2-hero-caption button:hover {
+    background-color: #1A5F7A !important;
+}
+
+/* Tags */
+.tag-pedido-online,
+.tag-destaque {
+    background-color: #2B7A9F !important;
+}
+
+/* Categorias Ativas */
+.categoria-ativa {
+    color: #2B7A9F !important;
+    border-bottom-color: #2B7A9F !important;
+}
+
+/* Info tooltips */
+.info_lista .top {
+    background-color: #2B7A9F !important;
+}
