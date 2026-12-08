@@ -310,10 +310,7 @@
             return;
         }
 
-        if (!ONLINE_ORDERS_ENABLED) {
-            controls.innerHTML = '<div class="detalhe-indisponivel">Pedidos online temporariamente indisponíveis. Faça seu pedido com nossa equipe.</div>';
-            return;
-        }
+        if (!ONLINE_ORDERS_ENABLED) return;
 
         if (product.rule.orderable === false) {
             controls.innerHTML = `<div class="detalhe-indisponivel">${escapeHtml(product.rule.message || 'Item disponível apenas com atendimento.')}</div>`;

@@ -20,13 +20,68 @@
 
 /* Menu Lateral */
 .menu-lateral {
+    color: #ffffff !important;
     background: linear-gradient(180deg, #2B7A9F 0%, #1A5F7A 100%) !important;
+}
+
+.menu-lateral-cabecalho {
+    border-bottom-color: rgba(255, 255, 255, 0.28) !important;
+}
+
+.menu-lateral-logo {
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35);
+}
+
+.menu-lateral-cabecalho strong {
+    color: #ffffff !important;
+}
+
+.menu-lateral-cabecalho span {
+    color: #D7EEF7 !important;
+}
+
+.menu-lateral-fechar {
+    color: #ffffff !important;
+    background: rgba(255, 255, 255, 0.18) !important;
+}
+
+.menu-lateral-links button,
+.menu-lateral-links a {
+    color: #ffffff !important;
+}
+
+.menu-lateral-links button > span,
+.menu-lateral-links a > span {
+    display: inline-flex;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #0E3D52 !important;
+    background: #F3D89A;
+    font-size: 1rem !important;
 }
 
 .menu-lateral-links button:hover,
 .menu-lateral-links button:focus,
-.menu-lateral-links a:hover {
-    background-color: rgba(255, 255, 255, 0.15) !important;
+.menu-lateral-links a:hover,
+.menu-lateral-links .is-active {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+.menu-lateral-links .is-active > span,
+.menu-lateral-links button:hover > span,
+.menu-lateral-links a:hover > span {
+    color: #0E3D52 !important;
+    background: #ffffff;
+}
+
+.menu-lateral-rodape {
+    color: #D7EEF7 !important;
 }
 
 /* Navegação do Cardápio */
